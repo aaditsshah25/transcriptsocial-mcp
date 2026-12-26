@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.transcriptsocial/transcriptsocial",
+  "description": "Transcripts of TikTok videos, Instagram Reels and YouTube videos for AI agents, with timestamps.",
+  "title": "TranscriptSocial",
+  "version": "1.0.0",
+  "websiteUrl": "https://transcriptsocial.io/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://transcriptsocial.io/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token with your TranscriptSocial API key (create one at https://transcriptsocial.io/dashboard; new accounts get 100 free credits)",
+          "isRequired": true,
+          "isSecret": true,
+          "value": "Bearer {api_key}",
+          "variables": { "api_key": { "description": "TranscriptSocial API key", "isRequired": true, "isSecret": true } }
+        }
+      ]
+    }
+  ]
+}
